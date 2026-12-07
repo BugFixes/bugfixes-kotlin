@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.1"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 junit = "4.13.2"
 robolectric = "4.18"
 androidxTest = "1.7.0"
